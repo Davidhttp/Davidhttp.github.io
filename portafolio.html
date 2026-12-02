@@ -146,7 +146,7 @@
             var estado = document.getElementById('mensajeEstado');
 
             var cuerpo = 'Nombre: ' + nombre + '\nCorreo: ' + correo + '\n\nMensaje:\n' + mensaje;
-            var mailtoUrl = 'mailto:herediatapid@gmail.com?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(cuerpo);
+            var mailtoUrl = 'mailto:herediatapiad@gmail.com?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(cuerpo);
 
             estado.innerHTML = '¡Gracias, <strong>' + nombre.replace(/</g, '&lt;') + '</strong>! Tu mensaje está listo para enviarse. Si no se abrió tu cliente de correo automáticamente, <a href="' + mailtoUrl + '">haz clic aquí para abrirlo</a>.';
             estado.classList.add('visible');
