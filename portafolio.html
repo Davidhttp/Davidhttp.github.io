@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículum Vitae - Portafolio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <header>
+            <h1>David Heredia Tapia</h1>
+            <h3>Estudiante de Ingeniería en Sistemas Computacionales</h3>
+            <span class="badge-status">🟢 6to Semestre | TecNM Morelia</span>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="sobre-mi.html">Sobre mí</a></li>
+                    <li><a href="formacion.html">Formación</a></li>
+                    <li><a href="habilidades.html">Habilidades</a></li>
+                    <li><a href="portafolio.html" class="activo">Portafolio</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="tarjeta">
+                <h2>Proyectos Académicos y Prácticas</h2>
+                <p>Muestra de proyectos, prácticas formativas y experimentos tecnológicos que he desarrollado a lo largo de mis estudios:</p>
+
+                <article class="proyecto">
+                    <h3>1. Explorador de Películas y Series Full Stack (Node.js, Express y PostgreSQL)</h3>
+                    <p>
+                        Proyecto integrador de Programación Web en el Instituto Tecnológico de Morelia. Incorporación de un backend en Node.js y Express conectado a una base de datos relacional en PostgreSQL con registro e inicio de sesión seguro (contraseñas hasheadas), consultas parametrizadas, búsqueda y filtrado por género, compra simulada e historial por usuario.
+                    </p>
+                    <p>
+                        <span class="etiqueta-tecnologia">Node.js</span>
+                        <span class="etiqueta-tecnologia">Express</span>
+                        <span class="etiqueta-tecnologia db">PostgreSQL</span>
+                        <span class="etiqueta-tecnologia">JavaScript</span>
+                        <span class="etiqueta-tecnologia metodologia">Trabajo en Equipo</span>
+                    </p>
+                </article>
+
+                <article class="proyecto">
+                    <h3>2. Prácticas Web Iniciales: Sitio para Pizzería y Tienda Virtual</h3>
+                    <p>
+                        Primeros desarrollos web realizados en el CECyTEM Plantel 12 Morelia en la materia de programación. Consistió en la maquetación y diseño de una página web temática para una pizzería y una pequeña tienda de prueba, combinando HTML para la estructura, CSS para el diseño visual y JavaScript para interacciones básicas.
+                    </p>
+                    <p>
+                        <span class="etiqueta-tecnologia">HTML5</span>
+                        <span class="etiqueta-tecnologia">CSS3</span>
+                        <span class="etiqueta-tecnologia">JavaScript</span>
+                        <span class="etiqueta-tecnologia">CECyTEM 12 Morelia</span>
+                    </p>
+                </article>
+
+                <article class="proyecto">
+                    <h3>3. Proyectos de Programación Orientada a Objetos en Java</h3>
+                    <p>
+                        Desarrollo de aplicaciones académicas en el ITM aplicando los principios de la POO en Java. Implementación de módulos con herencia, clases abstractas, interfaces, colecciones y manejo de excepciones para la manipulación y procesamiento ordenado de datos.
+                    </p>
+                    <p>
+                        <span class="etiqueta-tecnologia">Java</span>
+                        <span class="etiqueta-tecnologia">POO</span>
+                        <span class="etiqueta-tecnologia">NetBeans</span>
+                        <span class="etiqueta-tecnologia">TecNM Morelia</span>
+                    </p>
+                </article>
+
+                <article class="proyecto">
+                    <h3>4. Modelado y Consultas en Bases de Datos (Access, MySQL y PostgreSQL)</h3>
+                    <p>
+                        Trayectoria práctica en almacenamiento y consulta de datos: desde las primeras pruebas introductorias con Microsoft Access en CECyTEM 12 Morelia hasta el diseño conceptual mediante diagramas entidad-relación, normalización de esquemas y ejecución de consultas SQL avanzadas en MySQL Workbench y PostgreSQL.
+                    </p>
+                    <p>
+                        <span class="etiqueta-tecnologia db">PostgreSQL</span>
+                        <span class="etiqueta-tecnologia db">MySQL</span>
+                        <span class="etiqueta-tecnologia db">SQL</span>
+                        <span class="etiqueta-tecnologia db">Microsoft Access</span>
+                    </p>
+                </article>
+
+                <article class="proyecto">
+                    <h3>5. Laboratorio de Sistemas Operativos, Arch Linux y Redes</h3>
+                    <p>
+                        Instalación desde terminal y configuración integral de un entorno de escritorio en Arch Linux. Prácticas con Minix para el análisis de microkernels, herramientas en Kali Linux y Ubuntu, administración de roles en Windows Server y ejercicios de telecomunicaciones y redes locales actualmente en curso.
+                    </p>
+                    <p>
+                        <span class="etiqueta-tecnologia os">Arch Linux</span>
+                        <span class="etiqueta-tecnologia os">Windows Server</span>
+                        <span class="etiqueta-tecnologia os">Kali Linux</span>
+                        <span class="etiqueta-tecnologia os">Minix</span>
+                        <span class="etiqueta-tecnologia">Redes y Telecomunicaciones</span>
+                    </p>
+                </article>
+
+                <hr>
+
+                <h2>Contacto</h2>
+                <p>Si deseas comunicarte conmigo para proyectos académicos o colaboraciones, puedes enviarme un mensaje mediante este formulario o contactarme en <a href="https://www.linkedin.com/in/david-heredia-tapia-450592380/" target="_blank" rel="noopener noreferrer">LinkedIn</a>:</p>
+
+                <fieldset>
+                    <legend>Enviar mensaje a David Heredia Tapia</legend>
+                    <form id="formContacto">
+                        <label for="nombreContacto">Nombre completo:</label>
+                        <input type="text" id="nombreContacto" name="nombre" placeholder="Escribe tu nombre" required>
+
+                        <label for="correoContacto">Correo electrónico:</label>
+                        <input type="email" id="correoContacto" name="correo" placeholder="ejemplo@correo.com" required>
+
+                        <label for="asuntoContacto">Asunto:</label>
+                        <input type="text" id="asuntoContacto" name="asunto" placeholder="Motivo de tu mensaje" required>
+
+                        <label for="mensajeContacto">Mensaje:</label>
+                        <textarea id="mensajeContacto" name="mensaje" rows="4" placeholder="Escribe aquí tu mensaje..." required></textarea>
+
+                        <button type="submit">Enviar mensaje</button>
+                        <div id="mensajeEstado" class="mensaje-estado" role="status" aria-live="polite"></div>
+                    </form>
+                </fieldset>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 - David Heredia Tapia. Currículum Vitae Digital para Programación Web.</p>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/david-heredia-tapia-450592380/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <span>&middot;</span>
+                <a href="https://github.com/Davidhttp" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <span>&middot;</span>
+                <a href="mailto:l24120338@morelia.tecnm.mx">Correo Institucional</a>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('formContacto').addEventListener('submit', function (event) {
+            event.preventDefault();
+            var nombre = document.getElementById('nombreContacto').value.trim();
+            var correo = document.getElementById('correoContacto').value.trim();
+            var asunto = document.getElementById('asuntoContacto').value.trim() || 'Contacto desde Currículum Digital';
+            var mensaje = document.getElementById('mensajeContacto').value.trim();
+            var estado = document.getElementById('mensajeEstado');
+
+            var cuerpo = 'Nombre: ' + nombre + '\nCorreo: ' + correo + '\n\nMensaje:\n' + mensaje;
+            var mailtoUrl = 'mailto:herediatapid@gmail.com?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(cuerpo);
+
+            estado.innerHTML = '¡Gracias, <strong>' + nombre.replace(/</g, '&lt;') + '</strong>! Tu mensaje está listo para enviarse. Si no se abrió tu cliente de correo automáticamente, <a href="' + mailtoUrl + '">haz clic aquí para abrirlo</a>.';
+            estado.classList.add('visible');
+            window.location.href = mailtoUrl;
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
